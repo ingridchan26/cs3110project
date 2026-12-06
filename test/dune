@@ -1,0 +1,7 @@
+(tests
+ (names test_BigRedMealPlanner test_planner)
+ (libraries ounit2 qcheck BigRedMealPlanner)
+ (deps (glob_files_rec ../data/*)))
+
+(cram
+ (deps ../bin/main.exe (glob_files_rec ../data/*)))
